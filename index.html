@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+fetch("https://api.agentui.ai/credits/agentui", {
+    credentials: "include"
+})
+.then(r => r.text())
+.then(alert)
+.catch(console.error);
+</script>
+</body>
+</html>
